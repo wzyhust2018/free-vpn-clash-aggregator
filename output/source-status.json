@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:30:07.865700+00:00",
+  "generated_at": "2026-12-27T14:44:08.077473+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -14,7 +14,7 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
       "received": 1996,
-      "added": 954
+      "added": 981
     },
     {
       "name": "awesome-vpn/awesome-vpn",
@@ -34,8 +34,8 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 598,
-      "added": 553
+      "received": 540,
+      "added": 506
     },
     {
       "name": "anaer/Sub",
@@ -49,14 +49,13 @@
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
       "ok": true,
       "received": 30,
-      "added": 19
+      "added": 20
     },
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
-      "ok": true,
-      "received": 202,
-      "added": 9
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -69,8 +68,8 @@
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 199,
-      "added": 0
+      "received": 214,
+      "added": 3
     }
   ]
 }
