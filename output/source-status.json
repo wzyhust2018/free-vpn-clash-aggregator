@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:08:51.184601+00:00",
+  "generated_at": "2027-01-01T23:30:46.834582+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -55,7 +55,7 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 169,
+      "received": 170,
       "added": 2
     },
     {
